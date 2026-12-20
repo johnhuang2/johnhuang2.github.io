@@ -9,7 +9,7 @@
 
 [1] B. Wu, Z. Ding, and J. Huang, "Exposing and Resolving Spurious Isolation in Federated Multimodal Continual Learning," **IEEE Transactions on Multimedia**, 2026, in print.
 
-[2] B. Wu, Z. Ding, and J. Huang, "RELIEF: Turning Missing Modalities into Training Acceleration for Federated Learning on Heterogeneous IoT Edge," **IEEE Internet of Things Journal**, 2026, in print.
+[2] B. Wu, Z. Ding, and J. Huang, "RELIEF: Turning Missing Modalities into Training Acceleration for Federated Learning on Heterogeneous IoT Edge," **IEEE Internet of Things Journal**, vol. 13, no. 21, Nov. 2026.
 
 [3] Z. Ding, J. Huang, Y. Zhao, and Z. Cai, "Combating Knowledge Diversity and Catastrophic Forgetting in UAV-Assisted Collaborative Vehicular Learning: A Game-Theoretic Approach," **ACM Transactions on Autonomous and Adaptive Systems**, 2026, in print.
 
